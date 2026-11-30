@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, 'queue.json')
 BASE = 'https://graph.facebook.com/v23.0'   # ключ «Instagram API (єдиний вхід)» працює через граф Facebook з id акаунта
 WAIT_S = 600
-PAGES = 'https://kt-stal.github.io/ktstal-social/'
+PAGES = 'https://petryshyndmytro-create.github.io/ktstal-social/'
 FB_PAGE = os.environ.get('FB_PAGE_ID', '').strip() or '1513391201857032'   # сторінка «КТ-Сталь · металобаза»; FB_PAGE_ID=0 вимикає дублювання
 
 

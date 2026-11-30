@@ -11,7 +11,7 @@ import os, json, shutil, hashlib
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, '..', 'черга.json')
 OUT = os.path.join(HERE, 'queue.json')
-PAGES = 'https://kt-stal.github.io/ktstal-social/'
+PAGES = 'https://petryshyndmytro-create.github.io/ktstal-social/'
 TR = dict(zip('абвгґдеєжзиіїйклмнопрстуфхцчшщьюя', ['a','b','v','h','g','d','e','ie','zh','z','y','i','i','i','k','l','m','n','o','p','r','s','t','u','f','kh','ts','ch','sh','shch','','iu','ia']))
 
 
