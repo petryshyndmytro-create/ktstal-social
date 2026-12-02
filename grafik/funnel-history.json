@@ -248,11 +248,16 @@
   "followers": 20,
   "profile_links_taps": 0,
   "profile_views": 13,
-  "reach": 120,
+  "reach": 157,
   "total_interactions": 1,
   "website_clicks": 3
  },
  "2026-12-02": {
-  "followers": 20
+  "followers": 20,
+  "profile_links_taps": 0,
+  "profile_views": 1,
+  "reach": 25,
+  "total_interactions": 0,
+  "website_clicks": 0
  }
 }
