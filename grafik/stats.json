@@ -1,17 +1,17 @@
 {
- "at": "2026-12-03T07:44Z",
+ "at": "2026-12-03T18:27Z",
  "followers": 20,
  "posts": {
   "2026-12-02-buvaie-faks": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-03T07:01",
-   "reach": 0,
+   "reach": 4,
    "saves": 0,
    "shares": 0,
-   "views": 0,
+   "views": 6,
    "total_interactions": 0,
-   "watch_ms": 0
+   "watch_ms": 20804
   },
   "2026-12-05-buvaie-didus": {
    "likes": 0,
@@ -22,7 +22,7 @@
    "shares": 0,
    "views": 70,
    "total_interactions": 0,
-   "watch_ms": 2731
+   "watch_ms": 2758
   },
   "2026-11-30-buvaie-sirko": {
    "likes": 1,
@@ -33,7 +33,7 @@
    "shares": 0,
    "views": 49,
    "total_interactions": 1,
-   "watch_ms": 2489
+   "watch_ms": 2546
   },
   "2026-11-30-buvaie-iou": {
    "likes": 0,
@@ -44,7 +44,7 @@
    "shares": 0,
    "views": 122,
    "total_interactions": 0,
-   "watch_ms": 3276
+   "watch_ms": 3339
   },
   "2026-12-01-buvaie-dvotavr": {
    "likes": 3,
@@ -55,7 +55,7 @@
    "shares": 0,
    "views": 149,
    "total_interactions": 4,
-   "watch_ms": 4941
+   "watch_ms": 4959
   },
   "2026-11-27-chorna-piatnytsia": {
    "likes": 0,
@@ -86,7 +86,7 @@
    "shares": 2,
    "views": 178,
    "total_interactions": 11,
-   "watch_ms": 5607
+   "watch_ms": 5668
   },
   "2026-11-19-mozhna-01": {
    "likes": 0,
@@ -402,7 +402,13 @@
    "website_clicks": 1
   },
   "2026-12-03": {
-   "followers": 20
+   "followers": 20,
+   "reach": 4,
+   "profile_views": 2,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0,
+   "dialogs": 1
   }
  }
 }
