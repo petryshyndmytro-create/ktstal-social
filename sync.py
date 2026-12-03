@@ -38,6 +38,7 @@ def main():
         if x.get('обкладинка'):   # без неї Instagram бере перший кадр ролика
             cp = os.path.normpath(os.path.join(os.path.dirname(SRC), x['обкладинка'])); dst = os.path.join(d, 'cover.jpg'); shutil.copyfile(cp, dst)
             y['обкладинка_url'] = f"{PAGES}m/{sl}/cover.jpg?v={hashlib.sha1(open(dst, 'rb').read()).hexdigest()[:8]}"
+        if 'ші' in x: y['ші'] = x['ші']   # позначка ШІ вручну; без поля: ролики так, каруселі ні
         if o and o.get('помилки'): y['помилки'] = o['помилки']
         out.append(y)
     for sl in os.listdir(os.path.join(HERE, 'm')):

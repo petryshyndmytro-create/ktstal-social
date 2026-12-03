@@ -61,7 +61,7 @@ def save(items):
 def when(x): return datetime.datetime.fromisoformat(x['час'])
 
 
-MAX_PER_DAY = 2   # 26.11: власник — ролик щодня; у день із каруселлю до дати виходять два дописи
+MAX_PER_DAY = 1   # 03.12.2026: власник — один допис на день, щоранку (пропущений день зсуває чергу)
 
 
 def published_on(items, day):
@@ -86,17 +86,22 @@ def wait_ready(cid):
     raise RuntimeError(f'контейнер {cid} не готовий за {WAIT_S} с')
 
 
+def ai(x):
+    """Позначка «AI info» (рішення власника 03.12.2026): усі ролики мають синтезований голос; фото й каруселі — лише з полем «ші»: true."""
+    return {'is_ai_generated': 'true'} if x.get('ші', x['тип'] == 'reel') else {}
+
+
 def container(x):
     _, me = env()
     if x['тип'] == 'reel':
         cid = api(f'{me}/media', {'media_type': 'REELS', 'video_url': x['urls'][0], 'caption': x['підпис'],
-                                  'share_to_feed': 'true', **({'cover_url': x['обкладинка_url']} if x.get('обкладинка_url') else {})})['id']
+                                  'share_to_feed': 'true', **ai(x), **({'cover_url': x['обкладинка_url']} if x.get('обкладинка_url') else {})})['id']
     elif x['тип'] == 'carousel':
         kids = [api(f'{me}/media', {'image_url': u, 'is_carousel_item': 'true'})['id'] for u in x['urls']]
         for k in kids: wait_ready(k)
-        cid = api(f'{me}/media', {'media_type': 'CAROUSEL', 'children': ','.join(kids), 'caption': x['підпис']})['id']
+        cid = api(f'{me}/media', {'media_type': 'CAROUSEL', 'children': ','.join(kids), 'caption': x['підпис'], **ai(x)})['id']
     else:
-        cid = api(f'{me}/media', {'image_url': x['urls'][0], 'caption': x['підпис']})['id']
+        cid = api(f'{me}/media', {'image_url': x['urls'][0], 'caption': x['підпис'], **ai(x)})['id']
     wait_ready(cid)
     return cid
 
@@ -117,7 +122,7 @@ def fb_post(x):
         vid = P(f'{FB_PAGE}/video_reels', {'upload_phase': 'start'})['video_id']
         api(f'https://rupload.facebook.com/video-upload/v23.0/{vid}', {}, method='POST',
             headers={'Authorization': f'OAuth {pt}', 'file_url': x['urls'][0]})
-        P(f'{FB_PAGE}/video_reels', {'upload_phase': 'finish', 'video_id': vid, 'video_state': 'PUBLISHED', 'description': x['підпис']})
+        P(f'{FB_PAGE}/video_reels', {'upload_phase': 'finish', 'video_id': vid, 'video_state': 'PUBLISHED', 'description': x['підпис'], **ai(x)})
         return vid, f'https://www.facebook.com/reel/{vid}'
     if x['тип'] == 'carousel':
         ids = [P(f'{FB_PAGE}/photos', {'url': u, 'published': 'false'})['id'] for u in x['urls']]
