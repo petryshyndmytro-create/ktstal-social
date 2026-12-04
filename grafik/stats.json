@@ -1,7 +1,18 @@
 {
- "at": "2026-12-04T05:35Z",
+ "at": "2026-12-04T07:04Z",
  "followers": 20,
  "posts": {
+  "2026-11-21-istoriia-02": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-12-04T07:01",
+   "reach": 0,
+   "saves": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0,
+   "watch_ms": 0
+  },
   "2026-12-02-buvaie-faks": {
    "likes": 0,
    "comments": 0,
@@ -138,7 +149,8 @@
    "2026-11-30-buvaie-iou": "https://www.facebook.com/reel/1574185511250968",
    "2026-11-30-buvaie-sirko": "https://www.facebook.com/reel/985110290985705",
    "2026-12-05-buvaie-didus": "https://www.facebook.com/reel/2309210709619824",
-   "2026-12-02-buvaie-faks": "https://www.facebook.com/reel/29312039105155520"
+   "2026-12-02-buvaie-faks": "https://www.facebook.com/reel/29312039105155520",
+   "2026-11-21-istoriia-02": "https://www.facebook.com/reel/1150949020969150"
   },
   "threads": {
    "2026-12-01-metal-02": "2026-11-26"
@@ -383,13 +395,15 @@
    "website_clicks": 1
   },
   "2026-12-03": {
-   "dialogs": 1,
    "followers": 20,
-   "profile_links_taps": 0,
-   "profile_views": 5,
    "reach": 5,
+   "profile_views": 5,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
    "total_interactions": 0,
-   "website_clicks": 0
+   "anna_leads": 3,
+   "anna_talks": 1,
+   "dialogs": 1
   },
   "2026-12-04": {
    "followers": 20
