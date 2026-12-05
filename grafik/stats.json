@@ -1,17 +1,17 @@
 {
- "at": "2026-12-05T07:43Z",
+ "at": "2026-12-05T22:48Z",
  "followers": 22,
  "posts": {
   "2026-12-05-buvaie-subota": {
-   "likes": 1,
+   "likes": 3,
    "comments": 0,
    "posted": "2026-12-05T07:01",
-   "reach": 1,
+   "reach": 7,
    "saves": 0,
    "shares": 0,
-   "views": 6,
-   "total_interactions": 1,
-   "watch_ms": 32085
+   "views": 25,
+   "total_interactions": 3,
+   "watch_ms": 20357
   },
   "2026-11-21-istoriia-02": {
    "likes": 0,
@@ -403,13 +403,18 @@
   "2026-12-04": {
    "followers": 20,
    "profile_links_taps": 0,
-   "profile_views": 20,
-   "reach": 11,
-   "total_interactions": 1,
+   "profile_views": 22,
+   "reach": 13,
+   "total_interactions": 2,
    "website_clicks": 0
   },
   "2026-12-05": {
-   "followers": 22
+   "followers": 22,
+   "reach": 5,
+   "profile_views": 3,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 2
   }
  }
 }
