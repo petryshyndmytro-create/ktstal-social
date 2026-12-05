@@ -272,11 +272,14 @@
   "website_clicks": 0
  },
  "2026-12-04": {
-  "followers": 21,
+  "followers": 20,
   "profile_links_taps": 0,
-  "profile_views": 16,
-  "reach": 9,
+  "profile_views": 19,
+  "reach": 11,
   "total_interactions": 0,
   "website_clicks": 0
+ },
+ "2026-12-05": {
+  "followers": 22
  }
 }
