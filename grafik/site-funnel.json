@@ -3183,7 +3183,7 @@
    }
   },
   "by_source": {
-   "youtube | youtube.com / referral": 2
+   "youtube | youtube.com / referral": 3
   },
   "networks": {
    "instagram": {
@@ -3267,7 +3267,7 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 2,
+    "sessions": 3,
     "users": 2,
     "events": {
      "Ringostat_calls": 0,
@@ -3284,7 +3284,7 @@
    }
   },
   "all_networks": {
-   "sessions": 2,
+   "sessions": 3,
    "users": 2,
    "events": {
     "Ringostat_calls": 0,
