@@ -381,7 +381,7 @@
   },
   "profile_links_taps": 0,
   "profile_views": 4,
-  "reach": 20,
+  "reach": 35,
   "site_calls": 0,
   "site_leads": 0,
   "site_sessions": 3,
@@ -399,9 +399,14 @@
    "tiktok": 0,
    "youtube": 3
   },
+  "profile_links_taps": 0,
+  "profile_views": 3,
+  "reach": 4,
   "site_calls": 0,
   "site_leads": 0,
   "site_sessions": 3,
-  "site_tel": 0
+  "site_tel": 0,
+  "total_interactions": 1,
+  "website_clicks": 0
  }
 }

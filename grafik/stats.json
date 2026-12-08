@@ -1,105 +1,105 @@
 {
- "at": "2026-12-08T07:40Z",
+ "at": "2026-12-08T15:56Z",
  "followers": 24,
  "posts": {
   "2026-12-11-buvaie-vodii": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-08T07:01",
-   "reach": 0,
+   "reach": 19,
    "saves": 0,
    "shares": 0,
-   "views": 18,
+   "views": 29,
    "total_interactions": 0,
-   "watch_ms": 0
+   "watch_ms": 9425
   },
   "2026-12-04-buvaie-prychip": {
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
    "posted": "2026-12-07T07:01",
-   "reach": 118,
+   "reach": 119,
    "saves": 0,
    "shares": 0,
-   "views": 131,
-   "total_interactions": 5,
-   "watch_ms": 8977
+   "views": 132,
+   "total_interactions": 6,
+   "watch_ms": 8963
   },
   "2026-12-06-buvaie-mykolai": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-06T07:01",
-   "reach": 109,
+   "reach": 110,
    "saves": 0,
    "shares": 0,
-   "views": 121,
+   "views": 122,
    "total_interactions": 0,
-   "watch_ms": 3357
+   "watch_ms": 3340
   },
   "2026-12-05-buvaie-subota": {
    "likes": 3,
    "comments": 0,
    "posted": "2026-12-05T07:01",
-   "reach": 9,
+   "reach": 10,
    "saves": 0,
    "shares": 0,
-   "views": 28,
+   "views": 29,
    "total_interactions": 3,
-   "watch_ms": 21204
+   "watch_ms": 19581
   },
   "2026-11-21-istoriia-02": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-04T07:01",
-   "reach": 6,
+   "reach": 7,
    "saves": 0,
    "shares": 0,
-   "views": 10,
+   "views": 11,
    "total_interactions": 0,
-   "watch_ms": 10399
+   "watch_ms": 9570
   },
   "2026-12-02-buvaie-faks": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-03T07:01",
-   "reach": 6,
+   "reach": 7,
    "saves": 0,
    "shares": 0,
-   "views": 7,
+   "views": 8,
    "total_interactions": 0,
-   "watch_ms": 18504
+   "watch_ms": 16541
   },
   "2026-12-05-buvaie-didus": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-02T07:01",
-   "reach": 69,
+   "reach": 70,
    "saves": 0,
    "shares": 0,
-   "views": 72,
+   "views": 73,
    "total_interactions": 0,
-   "watch_ms": 3068
+   "watch_ms": 3038
   },
   "2026-11-30-buvaie-sirko": {
    "likes": 1,
    "comments": 0,
    "posted": "2026-12-01T07:01",
-   "reach": 49,
+   "reach": 50,
    "saves": 0,
    "shares": 0,
-   "views": 53,
+   "views": 54,
    "total_interactions": 1,
-   "watch_ms": 2981
+   "watch_ms": 3041
   },
   "2026-11-30-buvaie-iou": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-30T07:00",
-   "reach": 108,
+   "reach": 109,
    "saves": 0,
    "shares": 0,
-   "views": 127,
+   "views": 128,
    "total_interactions": 0,
-   "watch_ms": 3665
+   "watch_ms": 3643
   },
   "2026-12-01-buvaie-dvotavr": {
    "likes": 4,
@@ -484,7 +484,7 @@
    },
    "profile_links_taps": 0,
    "profile_views": 4,
-   "reach": 20,
+   "reach": 35,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 3,
@@ -505,7 +505,12 @@
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 3,
-   "site_tel": 0
+   "site_tel": 0,
+   "reach": 4,
+   "profile_views": 3,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 1
   }
  }
 }
