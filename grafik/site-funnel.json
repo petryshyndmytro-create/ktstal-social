@@ -3516,7 +3516,7 @@
   },
   "by_source": {
    "facebook | m.facebook.com / referral": 4,
-   "youtube | youtube.com / referral": 2,
+   "youtube | youtube.com / referral": 3,
    "facebook | facebook.com / referral": 1
   },
   "networks": {
@@ -3601,8 +3601,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 2,
-    "users": 1,
+    "sessions": 3,
+    "users": 2,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -3618,8 +3618,8 @@
    }
   },
   "all_networks": {
-   "sessions": 7,
-   "users": 6,
+   "sessions": 8,
+   "users": 7,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,
