@@ -1,67 +1,67 @@
 {
- "at": "2026-12-10T07:40Z",
+ "at": "2026-12-10T20:13Z",
  "followers": 25,
  "posts": {
   "2026-12-03-vhadai-profnastyl": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-10T07:01",
-   "reach": 1,
+   "reach": 9,
    "saves": 0,
    "shares": 0,
-   "views": 4,
+   "views": 12,
    "total_interactions": 0,
-   "watch_ms": 3253
+   "watch_ms": 5291
   },
   "2026-12-08-buvaie-rybalka": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-09T07:01",
-   "reach": 5,
+   "reach": 7,
    "saves": 0,
    "shares": 0,
-   "views": 8,
+   "views": 10,
    "total_interactions": 0,
-   "watch_ms": 7798
+   "watch_ms": 6680
   },
   "2026-12-11-buvaie-vodii": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-08T07:01",
-   "reach": 24,
+   "reach": 26,
    "saves": 0,
    "shares": 0,
-   "views": 34,
+   "views": 37,
    "total_interactions": 0,
-   "watch_ms": 7825
+   "watch_ms": 8079
   },
   "2026-12-04-buvaie-prychip": {
    "likes": 6,
    "comments": 0,
    "posted": "2026-12-07T07:01",
-   "reach": 121,
+   "reach": 124,
    "saves": 0,
    "shares": 0,
-   "views": 134,
+   "views": 136,
    "total_interactions": 6,
-   "watch_ms": 8955
+   "watch_ms": 9257
   },
   "2026-12-06-buvaie-mykolai": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-06T07:01",
-   "reach": 112,
+   "reach": 115,
    "saves": 0,
    "shares": 0,
-   "views": 124,
+   "views": 127,
    "total_interactions": 0,
-   "watch_ms": 3359
+   "watch_ms": 3510
   },
   "2026-12-05-buvaie-subota": {
    "likes": 3,
    "comments": 0,
    "posted": "2026-12-05T07:01",
-   "reach": 12,
+   "reach": 13,
    "saves": 0,
    "shares": 0,
    "views": 31,
@@ -179,10 +179,10 @@
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-20T14:10",
-   "reach": 19,
+   "reach": 20,
    "saves": 1,
    "shares": 1,
-   "views": 62,
+   "views": 63,
    "total_interactions": 2
   },
   "2026-11-10-metal-01": {
@@ -508,7 +508,7 @@
    },
    "profile_links_taps": 0,
    "profile_views": 5,
-   "reach": 6,
+   "reach": 8,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 10,
@@ -529,7 +529,12 @@
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 8,
-   "site_tel": 0
+   "site_tel": 0,
+   "reach": 6,
+   "profile_views": 8,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0
   }
  }
 }
