@@ -432,21 +432,36 @@
  "2026-12-10": {
   "followers": 25,
   "nets": {
-   "facebook": 5,
+   "facebook": 9,
    "instagram": 0,
    "linkedin": 0,
    "threads": 0,
    "tiktok": 0,
-   "youtube": 3
+   "youtube": 11
   },
   "profile_links_taps": 0,
-  "profile_views": 8,
-  "reach": 6,
+  "profile_views": 12,
+  "reach": 9,
   "site_calls": 0,
   "site_leads": 0,
-  "site_sessions": 8,
+  "site_sessions": 20,
   "site_tel": 0,
   "total_interactions": 0,
   "website_clicks": 0
+ },
+ "2026-12-11": {
+  "followers": 25,
+  "nets": {
+   "facebook": 0,
+   "instagram": 0,
+   "linkedin": 0,
+   "threads": 0,
+   "tiktok": 0,
+   "youtube": 1
+  },
+  "site_calls": 0,
+  "site_leads": 0,
+  "site_sessions": 1,
+  "site_tel": 0
  }
 }

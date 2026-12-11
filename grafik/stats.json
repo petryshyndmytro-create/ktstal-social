@@ -1,23 +1,34 @@
 {
- "at": "2026-12-10T20:13Z",
+ "at": "2026-12-11T07:02Z",
  "followers": 25,
  "posts": {
+  "2026-12-10-buvaie-komplektatsiia": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-12-11T07:01",
+   "reach": 0,
+   "saves": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0,
+   "watch_ms": 0
+  },
   "2026-12-03-vhadai-profnastyl": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-10T07:01",
-   "reach": 9,
+   "reach": 12,
    "saves": 0,
    "shares": 0,
-   "views": 12,
+   "views": 16,
    "total_interactions": 0,
-   "watch_ms": 5291
+   "watch_ms": 6059
   },
   "2026-12-08-buvaie-rybalka": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-09T07:01",
-   "reach": 7,
+   "reach": 8,
    "saves": 0,
    "shares": 0,
    "views": 10,
@@ -222,7 +233,8 @@
    "2026-12-04-buvaie-prychip": "https://www.facebook.com/reel/1682762050051441",
    "2026-12-11-buvaie-vodii": "https://www.facebook.com/reel/1728698935494019",
    "2026-12-08-buvaie-rybalka": "https://www.facebook.com/reel/1533368022019118",
-   "2026-12-03-vhadai-profnastyl": "https://www.facebook.com/reel/2150176809195704"
+   "2026-12-03-vhadai-profnastyl": "https://www.facebook.com/reel/2150176809195704",
+   "2026-12-10-buvaie-komplektatsiia": "https://www.facebook.com/reel/2385019592258203"
   },
   "threads": {
    "2026-12-01-metal-02": "2026-11-26"
@@ -251,26 +263,6 @@
   "youtube": {}
  },
  "funnel": {
-  "2026-11-27": {
-   "followers": 14,
-   "nets": {
-    "instagram": 0,
-    "facebook": 0,
-    "threads": 0,
-    "linkedin": 0,
-    "tiktok": 0,
-    "youtube": 2
-   },
-   "profile_links_taps": 0,
-   "profile_views": 5,
-   "reach": 580,
-   "site_calls": 0,
-   "site_leads": 0,
-   "site_sessions": 2,
-   "site_tel": 0,
-   "total_interactions": 4,
-   "website_clicks": 0
-  },
   "2026-11-28": {
    "followers": 15,
    "nets": {
@@ -520,21 +512,36 @@
    "followers": 25,
    "nets": {
     "instagram": 0,
-    "facebook": 5,
+    "facebook": 9,
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 3
+    "youtube": 11
    },
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 8,
+   "site_sessions": 20,
    "site_tel": 0,
-   "reach": 6,
-   "profile_views": 8,
+   "reach": 9,
+   "profile_views": 12,
    "website_clicks": 0,
    "profile_links_taps": 0,
    "total_interactions": 0
+  },
+  "2026-12-11": {
+   "followers": 25,
+   "site_sessions": 1,
+   "site_tel": 0,
+   "site_calls": 0,
+   "site_leads": 0,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 1
+   }
   }
  }
 }
