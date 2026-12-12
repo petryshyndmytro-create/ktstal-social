@@ -3515,7 +3515,7 @@
    }
   },
   "by_source": {
-   "youtube | youtube.com / referral": 11,
+   "youtube | youtube.com / referral": 12,
    "facebook | m.facebook.com / referral": 4,
    "facebook | facebook.com / referral": 3,
    "facebook | l.facebook.com / referral": 1,
@@ -3603,8 +3603,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 11,
-    "users": 8,
+    "sessions": 12,
+    "users": 9,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -3620,8 +3620,8 @@
    }
   },
   "all_networks": {
-   "sessions": 20,
-   "users": 17,
+   "sessions": 21,
+   "users": 18,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,
@@ -3685,7 +3685,7 @@
    }
   },
   "by_source": {
-   "youtube | youtube.com / referral": 2
+   "youtube | youtube.com / referral": 18
   },
   "networks": {
    "instagram": {
@@ -3769,8 +3769,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 2,
-    "users": 2,
+    "sessions": 18,
+    "users": 17,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -3786,8 +3786,174 @@
    }
   },
   "all_networks": {
-   "sessions": 2,
-   "users": 2,
+   "sessions": 18,
+   "users": 17,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   },
+   "calls": 0,
+   "calls_answered": 0,
+   "calls_unique": 0,
+   "calls_proper": 0
+  },
+  "meta_paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  }
+ },
+ "2026-12-12": {
+  "sessions": 0,
+  "users": 0,
+  "events": {
+   "Ringostat_calls": 0,
+   "ClickTel": 0,
+   "Form_send_all": 0,
+   "Viber": 0,
+   "Telegram": 0,
+   "DownloadPriceMain": 0
+  },
+  "calls": 0,
+  "calls_answered": 0,
+  "calls_unique": 0,
+  "calls_proper": 0,
+  "organic": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "paid": {
+   "sessions": 0,
+   "events": {
+    "Ringostat_calls": 0,
+    "ClickTel": 0,
+    "Form_send_all": 0,
+    "Viber": 0,
+    "Telegram": 0,
+    "DownloadPriceMain": 0
+   }
+  },
+  "by_source": {
+   "youtube | youtube.com / referral": 8
+  },
+  "networks": {
+   "instagram": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "facebook": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "threads": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "linkedin": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "tiktok": {
+    "sessions": 0,
+    "users": 0,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   },
+   "youtube": {
+    "sessions": 8,
+    "users": 8,
+    "events": {
+     "Ringostat_calls": 0,
+     "ClickTel": 0,
+     "Form_send_all": 0,
+     "Viber": 0,
+     "Telegram": 0,
+     "DownloadPriceMain": 0
+    },
+    "calls": 0,
+    "calls_answered": 0,
+    "calls_unique": 0,
+    "calls_proper": 0
+   }
+  },
+  "all_networks": {
+   "sessions": 8,
+   "users": 8,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,

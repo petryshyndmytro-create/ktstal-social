@@ -1,17 +1,28 @@
 {
- "at": "2026-12-11T21:25Z",
+ "at": "2026-12-12T07:02Z",
  "followers": 26,
  "posts": {
+  "2026-12-13-buvaie-menedzhery": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-12-12T07:01",
+   "reach": 0,
+   "saves": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0,
+   "watch_ms": 0
+  },
   "2026-12-10-buvaie-komplektatsiia": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-11T07:01",
-   "reach": 17,
+   "reach": 111,
    "saves": 0,
    "shares": 0,
-   "views": 19,
+   "views": 114,
    "total_interactions": 0,
-   "watch_ms": 3774
+   "watch_ms": 1450
   },
   "2026-12-03-vhadai-profnastyl": {
    "likes": 0,
@@ -234,7 +245,8 @@
    "2026-12-11-buvaie-vodii": "https://www.facebook.com/reel/1728698935494019",
    "2026-12-08-buvaie-rybalka": "https://www.facebook.com/reel/1533368022019118",
    "2026-12-03-vhadai-profnastyl": "https://www.facebook.com/reel/2150176809195704",
-   "2026-12-10-buvaie-komplektatsiia": "https://www.facebook.com/reel/2385019592258203"
+   "2026-12-10-buvaie-komplektatsiia": "https://www.facebook.com/reel/2385019592258203",
+   "2026-12-13-buvaie-menedzhery": "https://www.facebook.com/reel/1432686175331905"
   },
   "threads": {
    "2026-12-01-metal-02": "2026-11-26"
@@ -264,26 +276,6 @@
   "youtube": {}
  },
  "funnel": {
-  "2026-11-28": {
-   "followers": 15,
-   "nets": {
-    "instagram": 1,
-    "facebook": 0,
-    "threads": 0,
-    "linkedin": 0,
-    "tiktok": 0,
-    "youtube": 0
-   },
-   "profile_links_taps": 0,
-   "profile_views": 25,
-   "reach": 525,
-   "site_calls": 0,
-   "site_leads": 0,
-   "site_sessions": 1,
-   "site_tel": 0,
-   "total_interactions": 2,
-   "website_clicks": 0
-  },
   "2026-11-29": {
    "followers": 17,
    "nets": {
@@ -517,14 +509,14 @@
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 11
+    "youtube": 12
    },
    "profile_links_taps": 0,
    "profile_views": 12,
    "reach": 17,
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 20,
+   "site_sessions": 21,
    "site_tel": 0,
    "total_interactions": 0,
    "website_clicks": 0
@@ -537,17 +529,32 @@
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 2
+    "youtube": 18
    },
-   "profile_links_taps": 0,
-   "profile_views": 1,
-   "reach": 11,
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 2,
+   "site_sessions": 18,
    "site_tel": 0,
-   "total_interactions": 0,
-   "website_clicks": 0
+   "reach": 105,
+   "profile_views": 1,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0
+  },
+  "2026-12-12": {
+   "followers": 26,
+   "site_sessions": 8,
+   "site_tel": 0,
+   "site_calls": 0,
+   "site_leads": 0,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 8
+   }
   }
  }
 }
