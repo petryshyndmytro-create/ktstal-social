@@ -3851,7 +3851,7 @@
    }
   },
   "by_source": {
-   "youtube | youtube.com / referral": 8
+   "youtube | youtube.com / referral": 9
   },
   "networks": {
    "instagram": {
@@ -3935,8 +3935,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 8,
-    "users": 8,
+    "sessions": 9,
+    "users": 9,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -3952,8 +3952,8 @@
    }
   },
   "all_networks": {
-   "sessions": 8,
-   "users": 8,
+   "sessions": 9,
+   "users": 9,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,
