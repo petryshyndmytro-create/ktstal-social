@@ -1,17 +1,17 @@
 {
- "at": "2026-12-12T07:38Z",
+ "at": "2026-12-12T08:24Z",
  "followers": 26,
  "posts": {
   "2026-12-13-buvaie-menedzhery": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-12T07:01",
-   "reach": 1,
+   "reach": 4,
    "saves": 0,
    "shares": 0,
-   "views": 2,
+   "views": 6,
    "total_interactions": 0,
-   "watch_ms": 0
+   "watch_ms": 2657
   },
   "2026-12-10-buvaie-komplektatsiia": {
    "likes": 0,
@@ -533,7 +533,7 @@
     "youtube": 18
    },
    "profile_links_taps": 0,
-   "profile_views": 1,
+   "profile_views": 2,
    "reach": 106,
    "site_calls": 0,
    "site_leads": 0,
@@ -555,7 +555,12 @@
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 9,
-   "site_tel": 0
+   "site_tel": 0,
+   "reach": 1,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0
   }
  }
 }
