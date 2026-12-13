@@ -1,28 +1,28 @@
 {
- "at": "2026-12-13T07:04Z",
+ "at": "2026-12-13T07:39Z",
  "followers": 26,
  "posts": {
   "2026-12-15-buvaie-inomarka": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-13T07:02",
-   "reach": 0,
+   "reach": 1,
    "saves": 0,
    "shares": 0,
-   "views": 0,
+   "views": 3,
    "total_interactions": 0,
-   "watch_ms": 0
+   "watch_ms": 637
   },
   "2026-12-13-buvaie-menedzhery": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-12T07:01",
-   "reach": 17,
+   "reach": 19,
    "saves": 0,
    "shares": 0,
    "views": 24,
    "total_interactions": 0,
-   "watch_ms": 5159
+   "watch_ms": 4723
   },
   "2026-12-10-buvaie-komplektatsiia": {
    "likes": 0,
@@ -277,7 +277,8 @@
    "2026-12-11-buvaie-vodii": "2026-12-08",
    "2026-12-08-buvaie-rybalka": "2026-12-09",
    "2026-12-03-vhadai-profnastyl": "2026-12-10",
-   "2026-12-10-buvaie-komplektatsiia": "2026-12-11"
+   "2026-12-10-buvaie-komplektatsiia": "2026-12-11",
+   "2026-12-13-buvaie-menedzhery": "2026-12-12"
   },
   "linkedin": {
    "2026-12-01-metal-02": "2026-11-26",
@@ -544,22 +545,18 @@
     "tiktok": 0,
     "youtube": 13
    },
+   "profile_links_taps": 0,
+   "profile_views": 1,
+   "reach": 17,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 13,
    "site_tel": 0,
-   "reach": 14,
-   "profile_views": 1,
-   "website_clicks": 0,
-   "profile_links_taps": 0,
-   "total_interactions": 0
+   "total_interactions": 0,
+   "website_clicks": 0
   },
   "2026-12-13": {
    "followers": 26,
-   "site_sessions": 0,
-   "site_tel": 0,
-   "site_calls": 0,
-   "site_leads": 0,
    "nets": {
     "instagram": 0,
     "facebook": 0,
@@ -567,7 +564,11 @@
     "linkedin": 0,
     "tiktok": 0,
     "youtube": 0
-   }
+   },
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 0,
+   "site_tel": 0
   }
  }
 }
