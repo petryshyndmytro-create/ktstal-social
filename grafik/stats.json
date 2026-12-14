@@ -1,28 +1,28 @@
 {
- "at": "2026-12-13T19:31Z",
+ "at": "2026-12-14T06:43Z",
  "followers": 26,
  "posts": {
   "2026-12-15-buvaie-inomarka": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-13T07:02",
-   "reach": 100,
+   "reach": 102,
    "saves": 0,
    "shares": 0,
-   "views": 105,
+   "views": 107,
    "total_interactions": 0,
-   "watch_ms": 1680
+   "watch_ms": 1958
   },
   "2026-12-13-buvaie-menedzhery": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-12T07:01",
-   "reach": 19,
+   "reach": 20,
    "saves": 0,
    "shares": 0,
-   "views": 24,
+   "views": 25,
    "total_interactions": 0,
-   "watch_ms": 4723
+   "watch_ms": 4701
   },
   "2026-12-10-buvaie-komplektatsiia": {
    "likes": 0,
@@ -39,12 +39,12 @@
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-10T07:01",
-   "reach": 15,
+   "reach": 16,
    "saves": 0,
    "shares": 0,
-   "views": 20,
+   "views": 22,
    "total_interactions": 0,
-   "watch_ms": 5395
+   "watch_ms": 5911
   },
   "2026-12-08-buvaie-rybalka": {
    "likes": 0,
@@ -55,7 +55,7 @@
    "shares": 0,
    "views": 11,
    "total_interactions": 0,
-   "watch_ms": 6736
+   "watch_ms": 6335
   },
   "2026-12-11-buvaie-vodii": {
    "likes": 0,
@@ -143,7 +143,7 @@
    "shares": 0,
    "views": 55,
    "total_interactions": 1,
-   "watch_ms": 3057
+   "watch_ms": 3032
   },
   "2026-11-30-buvaie-iou": {
    "likes": 0,
@@ -154,7 +154,7 @@
    "shares": 0,
    "views": 134,
    "total_interactions": 0,
-   "watch_ms": 3684
+   "watch_ms": 3875
   },
   "2026-12-01-buvaie-dvotavr": {
    "likes": 4,
@@ -196,7 +196,7 @@
    "shares": 2,
    "views": 179,
    "total_interactions": 11,
-   "watch_ms": 5648
+   "watch_ms": 5718
   },
   "2026-11-19-mozhna-01": {
    "likes": 0,
@@ -212,10 +212,10 @@
    "likes": 0,
    "comments": 0,
    "posted": "2026-11-20T14:10",
-   "reach": 21,
+   "reach": 22,
    "saves": 1,
    "shares": 1,
-   "views": 64,
+   "views": 66,
    "total_interactions": 2
   },
   "2026-11-10-metal-01": {
@@ -290,26 +290,6 @@
   "youtube": {}
  },
  "funnel": {
-  "2026-11-30": {
-   "followers": 17,
-   "nets": {
-    "instagram": 0,
-    "facebook": 0,
-    "threads": 0,
-    "linkedin": 0,
-    "tiktok": 0,
-    "youtube": 5
-   },
-   "profile_links_taps": 0,
-   "profile_views": 43,
-   "reach": 583,
-   "site_calls": 0,
-   "site_leads": 0,
-   "site_sessions": 5,
-   "site_tel": 0,
-   "total_interactions": 6,
-   "website_clicks": 0
-  },
   "2026-12-01": {
    "followers": 20,
    "nets": {
@@ -565,15 +545,18 @@
     "tiktok": 0,
     "youtube": 0
    },
+   "profile_links_taps": 0,
+   "profile_views": 2,
+   "reach": 96,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 0,
    "site_tel": 0,
-   "reach": 94,
-   "profile_views": 1,
-   "website_clicks": 0,
-   "profile_links_taps": 0,
-   "total_interactions": 0
+   "total_interactions": 0,
+   "website_clicks": 0
+  },
+  "2026-12-14": {
+   "followers": 26
   }
  }
 }
