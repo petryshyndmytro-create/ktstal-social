@@ -1,17 +1,28 @@
 {
- "at": "2026-12-16T00:45Z",
+ "at": "2026-12-16T07:03Z",
  "followers": 26,
  "posts": {
+  "2026-12-21-buvaie-bukhhalteriia": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-12-16T07:01",
+   "reach": 0,
+   "saves": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0,
+   "watch_ms": 0
+  },
   "2026-12-19-buvaie-bus": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-15T07:01",
-   "reach": 29,
+   "reach": 31,
    "saves": 0,
    "shares": 0,
-   "views": 32,
+   "views": 34,
    "total_interactions": 0,
-   "watch_ms": 3999
+   "watch_ms": 3800
   },
   "2026-12-17-buvaie-oplata": {
    "likes": 0,
@@ -282,7 +293,8 @@
    "2026-12-13-buvaie-menedzhery": "https://www.facebook.com/reel/1432686175331905",
    "2026-12-15-buvaie-inomarka": "https://www.facebook.com/reel/1729680655422572",
    "2026-12-17-buvaie-oplata": "https://www.facebook.com/reel/2079774726070547",
-   "2026-12-19-buvaie-bus": "https://www.facebook.com/reel/1831331678993218"
+   "2026-12-19-buvaie-bus": "https://www.facebook.com/reel/1831331678993218",
+   "2026-12-21-buvaie-bukhhalteriia": "https://www.facebook.com/reel/1940099517152581"
   },
   "threads": {
    "2026-12-01-metal-02": "2026-11-26"
@@ -550,14 +562,14 @@
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 33
+    "youtube": 36
    },
    "profile_links_taps": 0,
    "profile_views": 2,
    "reach": 19,
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 34,
+   "site_sessions": 37,
    "site_tel": 0,
    "total_interactions": 0,
    "website_clicks": 0
@@ -570,21 +582,33 @@
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 4
+    "youtube": 17
    },
-   "profile_links_taps": 0,
-   "profile_views": 2,
-   "reach": 26,
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 4,
+   "site_sessions": 17,
    "site_tel": 0,
-   "total_interactions": 0,
+   "reach": 28,
+   "profile_views": 2,
    "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0,
    "dialogs": 1
   },
   "2026-12-16": {
-   "followers": 26
+   "followers": 26,
+   "site_sessions": 5,
+   "site_tel": 0,
+   "site_calls": 0,
+   "site_leads": 0,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 5
+   }
   }
  }
 }
