@@ -5012,7 +5012,7 @@
    }
   },
   "by_source": {
-   "youtube | youtube.com / referral": 18
+   "youtube | youtube.com / referral": 19
   },
   "networks": {
    "instagram": {
@@ -5096,8 +5096,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 18,
-    "users": 18,
+    "sessions": 19,
+    "users": 19,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -5113,8 +5113,8 @@
    }
   },
   "all_networks": {
-   "sessions": 18,
-   "users": 18,
+   "sessions": 19,
+   "users": 19,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,
