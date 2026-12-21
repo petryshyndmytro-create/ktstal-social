@@ -1,15 +1,15 @@
 {
- "at": "2026-12-21T07:40Z",
+ "at": "2026-12-21T12:21Z",
  "followers": 27,
  "posts": {
   "2027-01-03-vhadai-03": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-21T07:01",
-   "reach": 0,
+   "reach": 2,
    "saves": 0,
    "shares": 0,
-   "views": 0,
+   "views": 4,
    "total_interactions": 0
   },
   "2026-12-20-sudnyi-vyviz": {
@@ -646,7 +646,7 @@
     "youtube": 0
    },
    "profile_links_taps": 0,
-   "profile_views": 1,
+   "profile_views": 2,
    "reach": 17,
    "site_calls": 0,
    "site_leads": 0,
@@ -668,7 +668,12 @@
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 6,
-   "site_tel": 0
+   "site_tel": 0,
+   "reach": 2,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0
   }
  }
 }
