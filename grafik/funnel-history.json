@@ -658,14 +658,14 @@
    "linkedin": 0,
    "threads": 0,
    "tiktok": 0,
-   "youtube": 35
+   "youtube": 36
   },
   "profile_links_taps": 0,
   "profile_views": 0,
   "reach": 2,
   "site_calls": 0,
   "site_leads": 0,
-  "site_sessions": 35,
+  "site_sessions": 36,
   "site_tel": 0,
   "total_interactions": 0,
   "website_clicks": 0
@@ -678,16 +678,31 @@
    "linkedin": 0,
    "threads": 0,
    "tiktok": 0,
-   "youtube": 5
+   "youtube": 6
   },
   "profile_links_taps": 0,
-  "profile_views": 1,
+  "profile_views": 2,
   "reach": 4,
   "site_calls": 0,
   "site_leads": 0,
-  "site_sessions": 5,
+  "site_sessions": 6,
   "site_tel": 0,
   "total_interactions": 0,
   "website_clicks": 0
+ },
+ "2026-12-23": {
+  "followers": 27,
+  "nets": {
+   "facebook": 0,
+   "instagram": 0,
+   "linkedin": 0,
+   "threads": 0,
+   "tiktok": 0,
+   "youtube": 2
+  },
+  "site_calls": 0,
+  "site_leads": 0,
+  "site_sessions": 2,
+  "site_tel": 0
  }
 }
