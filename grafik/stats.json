@@ -1,15 +1,15 @@
 {
- "at": "2026-12-23T07:06Z",
+ "at": "2026-12-23T07:40Z",
  "followers": 27,
  "posts": {
   "2027-02-13-pro-nas-02": {
    "likes": 0,
    "comments": 0,
    "posted": "2026-12-23T07:01",
-   "reach": 0,
+   "reach": 2,
    "saves": 0,
    "shares": 0,
-   "views": 0,
+   "views": 3,
    "total_interactions": 0
   },
   "2027-01-19-metal-06": {
@@ -679,10 +679,6 @@
   },
   "2026-12-23": {
    "followers": 27,
-   "site_sessions": 2,
-   "site_tel": 0,
-   "site_calls": 0,
-   "site_leads": 0,
    "nets": {
     "instagram": 0,
     "facebook": 0,
@@ -690,7 +686,11 @@
     "linkedin": 0,
     "tiktok": 0,
     "youtube": 2
-   }
+   },
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 2,
+   "site_tel": 0
   }
  }
 }
