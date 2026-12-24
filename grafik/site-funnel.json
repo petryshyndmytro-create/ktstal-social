@@ -5839,7 +5839,9 @@
     "DownloadPriceMain": 0
    }
   },
-  "by_source": {},
+  "by_source": {
+   "youtube | youtube.com / referral": 1
+  },
   "networks": {
    "instagram": {
     "sessions": 0,
@@ -5922,8 +5924,8 @@
     "calls_proper": 0
    },
    "youtube": {
-    "sessions": 0,
-    "users": 0,
+    "sessions": 1,
+    "users": 1,
     "events": {
      "Ringostat_calls": 0,
      "ClickTel": 0,
@@ -5939,8 +5941,8 @@
    }
   },
   "all_networks": {
-   "sessions": 0,
-   "users": 0,
+   "sessions": 1,
+   "users": 1,
    "events": {
     "Ringostat_calls": 0,
     "ClickTel": 0,
