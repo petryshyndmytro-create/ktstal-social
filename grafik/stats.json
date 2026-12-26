@@ -1,7 +1,17 @@
 {
- "at": "2026-12-25T21:31Z",
+ "at": "2026-12-26T07:07Z",
  "followers": 27,
  "posts": {
+  "2027-01-26-metal-07": {
+   "likes": 0,
+   "comments": 0,
+   "posted": "2026-12-26T07:03",
+   "reach": 0,
+   "saves": 0,
+   "shares": 0,
+   "views": 0,
+   "total_interactions": 0
+  },
   "2026-12-25-rizdvo": {
    "likes": 1,
    "comments": 0,
@@ -397,7 +407,8 @@
    "2027-01-19-metal-06": "https://www.facebook.com/122093315613573300/posts/122111879775573300",
    "2027-02-13-pro-nas-02": "https://www.facebook.com/122093315613573300/posts/122112219237573300",
    "2027-02-16-metal-09": "https://www.facebook.com/122093315613573300/posts/122112566205573300",
-   "2026-12-25-rizdvo": "https://www.facebook.com/122093315613573300/posts/122112892785573300"
+   "2026-12-25-rizdvo": "https://www.facebook.com/122093315613573300/posts/122112892785573300",
+   "2027-01-26-metal-07": "https://www.facebook.com/122093315613573300/posts/122113243185573300"
   },
   "threads": {
    "2026-12-01-metal-02": "2026-11-26"
@@ -439,26 +450,6 @@
   "youtube": {}
  },
  "funnel": {
-  "2026-12-12": {
-   "followers": 26,
-   "nets": {
-    "instagram": 0,
-    "facebook": 0,
-    "threads": 0,
-    "linkedin": 0,
-    "tiktok": 0,
-    "youtube": 13
-   },
-   "profile_links_taps": 0,
-   "profile_views": 1,
-   "reach": 22,
-   "site_calls": 0,
-   "site_leads": 0,
-   "site_sessions": 13,
-   "site_tel": 0,
-   "total_interactions": 0,
-   "website_clicks": 0
-  },
   "2026-12-13": {
    "followers": 26,
    "nets": {
@@ -708,17 +699,32 @@
     "threads": 0,
     "linkedin": 0,
     "tiktok": 0,
-    "youtube": 3
+    "youtube": 6
    },
-   "profile_links_taps": 0,
-   "profile_views": 0,
-   "reach": 2,
    "site_calls": 0,
    "site_leads": 0,
-   "site_sessions": 3,
+   "site_sessions": 6,
    "site_tel": 0,
-   "total_interactions": 0,
-   "website_clicks": 0
+   "reach": 2,
+   "profile_views": 1,
+   "website_clicks": 0,
+   "profile_links_taps": 0,
+   "total_interactions": 0
+  },
+  "2026-12-26": {
+   "followers": 27,
+   "site_sessions": 2,
+   "site_tel": 0,
+   "site_calls": 0,
+   "site_leads": 0,
+   "nets": {
+    "instagram": 0,
+    "facebook": 0,
+    "threads": 0,
+    "linkedin": 0,
+    "tiktok": 0,
+    "youtube": 2
+   }
   }
  }
 }
