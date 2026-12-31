@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T07:05Z",
+ "at": "2026-12-31T07:40Z",
  "followers": 27,
  "posts": {
   "2027-01-06-metal-12": {
@@ -9,7 +9,7 @@
    "reach": 0,
    "saves": 0,
    "shares": 0,
-   "views": 0,
+   "views": 2,
    "total_interactions": 0
   },
   "2027-01-04-deshevshe-07": {
@@ -503,7 +503,8 @@
    "2026-11-10-metal-01": "2026-12-10",
    "2026-11-09-znaiomstvo-kilometry": "2026-12-15",
    "2027-02-16-metal-09": "2026-12-24",
-   "2026-12-27-metal-10": "2026-12-29"
+   "2026-12-27-metal-10": "2026-12-29",
+   "2027-01-06-metal-12": "2026-12-31"
   },
   "youtube": {}
  },
@@ -758,22 +759,18 @@
     "tiktok": 0,
     "youtube": 1
    },
+   "profile_links_taps": 0,
+   "profile_views": 1,
+   "reach": 3,
    "site_calls": 0,
    "site_leads": 0,
    "site_sessions": 1,
    "site_tel": 0,
-   "reach": 3,
-   "profile_views": 1,
-   "website_clicks": 1,
-   "profile_links_taps": 0,
-   "total_interactions": 0
+   "total_interactions": 0,
+   "website_clicks": 1
   },
   "2026-12-31": {
    "followers": 27,
-   "site_sessions": 1,
-   "site_tel": 0,
-   "site_calls": 0,
-   "site_leads": 0,
    "nets": {
     "instagram": 1,
     "facebook": 0,
@@ -781,7 +778,11 @@
     "linkedin": 0,
     "tiktok": 0,
     "youtube": 0
-   }
+   },
+   "site_calls": 0,
+   "site_leads": 0,
+   "site_sessions": 1,
+   "site_tel": 0
   }
  }
 }
